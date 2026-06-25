@@ -1,0 +1,76 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app-header {
+  background: linear-gradient(135deg, #2d1a10, #1a0f0a);
+  border-bottom: 2px solid var(--border);
+  padding: 1.5rem 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  text-align: center;
+  justify-content: center;
+}
+
+.app-header h1 {
+  font-size: 1.8rem;
+  color: var(--accent2);
+  letter-spacing: 0.05em;
+  text-shadow: 0 0 20px rgba(200, 130, 40, 0.4);
+}
+
+.header-ornament {
+  color: var(--accent);
+  font-size: 1.2rem;
+}
+
+.app-main {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 0;
+}
+
+.controls-column {
+  background: var(--surface);
+  border-right: 1px solid var(--border);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  overflow-y: auto;
+}
+
+.result-column {
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+}
+
+.generate-btn {
+  background: linear-gradient(135deg, #8b4513, #c8832a);
+  color: #fff8f0;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  padding: 0.9rem 1.5rem;
+  font-size: 1.1rem;
+  font-family: 'Georgia', serif;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 2px 8px rgba(200, 130, 40, 0.3);
+}
+
+.generate-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #a0521a, #e8a040);
+  box-shadow: 0 4px 16px rgba(200, 130, 40, 0.5);
+  transform: translateY(-1px);
+}
+
+.generate-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
